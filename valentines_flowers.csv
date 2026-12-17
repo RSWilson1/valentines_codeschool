@@ -1,0 +1,26 @@
+flower_id,flower,colour,season,valentines_sales,vase_life_days,cost_gbp
+F19,Sweet Pea,Pink,May-Aug,800,4.0,0.7
+F08,Lily,White,Year–round,"1,800",12.0,2.0
+F06, Ranunculus ,Pink,Jan-Apr,2000,,1.6
+F07,Freesia,White,Dec-Apr,800,7.0,0.9
+F09,CARNATION,Red,Year–round,900,14.0,0.6
+F03,Daffodil,Yellow,Jan-Mar,600,5.0,0.4
+F01, Rose ,Red,year-round,5200,9.0,2.1
+F13,Iris,Blue ,Oct–Feb,600,,£1.00
+F05,ANEMONE,White,Nov-Mar,900,5.0,£1.20
+F20,Hydrangea,Blue ,Jun-Oct,600,15.0,£2.50
+F18,LAVENDER,Purple,Jun–Aug,700,12.0,0.9
+F19,Sweet Pea,Pink,May-Aug,800,4.0,0.7
+F12,Orchid,Purple,Year–round,900,21.0,3.5
+F02,Tulip,Pink,Dec-Apr,"3,000",7.0,£0.70
+F08,LILY,White,Year–round,"1,800",12.0,2.0
+F15,Peony,Pink ,Apr-Jun,3600,6.0,£3.80
+F17,DAHLIA,ORANGE,Aug-Jan,500,5.0,£1.40
+F04,Hyacinth,Purple ,Jan-Mar,700,8.0,1.1
+F16,Sunflower,Yellow,Jun-Sep,1000,9.0,£1.30
+F14,Gerbera,Pink,Feb-Oct,1000,10.0,0.9
+F15,PEONY,Pink ,Apr-Jun,3600,6.0,£3.80
+F20,Hydrangea,Blue ,Jun-Oct,600,15.0,£2.50
+F04,Hyacinth,Purple ,Jan-Mar,700,8.0,1.1
+F10,Alstroemeria,Pink,Year-round,900,13.0,£0.80
+F11,gypsophila,White,Year–round,"1,600",10.0,0.5
